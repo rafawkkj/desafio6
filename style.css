@@ -1,0 +1,214 @@
+/* ======== Reset e Base ======== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+main {
+    padding: 30px 0;
+}
+
+/* ======== Cabeçalho ======== */
+header {
+    background: var(--header-bg);
+    color: var(--text-color);
+    text-align: center;
+    padding: 25px 0;
+    border-bottom: 3px solid var(--accent);
+    transition: background 0.4s, color 0.4s;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    margin: 0 12px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+   color: rgb(190, 7, 7);
+}
+
+#dark-mode-toggle {
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: var(--text-color);
+    font-size: 1.4rem;
+    margin-left: 15px;
+    transition: transform 0.3s;
+}
+
+#dark-mode-toggle:hover {
+    transform: rotate(15deg);
+}
+
+/* ======== Página ======== */
+.titulo-pagina {
+    text-align: center;
+    color: var(--accent);
+    font-size: 1.8rem;
+    margin-top: 20px;
+}
+
+.subtitulo {
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--text-color);
+}
+
+/* ======== Cards das Notícias ======== */
+.noticias-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 25px;
+    width: 100%;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+    border-left: 5px solid var(--accent);
+}
+
+.card-conteudo h3 {
+    font-size: 1.5rem;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+.card-conteudo p {
+    color: var(--text-color);
+    line-height: 1.6;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.card-meta {
+    text-align: right;
+    font-size: 0.9rem;
+    color: var(--meta);
+}
+
+/* ======== Rodapé ======== */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background: var(--header-bg);
+    color: var(--text-color);
+    border-top: 3px solid var(--accent);
+    margin-top: 40px;
+}
+
+/* ======== Tema Claro ======== */
+body.light-mode {
+    --header-bg: #eaf2ff;
+    --card-bg: #ffffff;
+    --text-color: #0b1d3a;
+    --accent: #004a91;
+    --meta: #555;
+    background: linear-gradient(180deg, #fdfdf5, #fff8e6);
+}
+
+/* ======== Tema Escuro ======== */
+body.dark-mode {
+    --header-bg: #0d0d0d;
+    --card-bg: #1a1a1a;
+    --text-color: #f2f2f2;
+    --accent: #e50914;
+    --meta: #bbb;
+    background: linear-gradient(180deg, #000, #150000);
+}
+
+/* ======== Transições e Responsividade ======== */
+* {
+    transition: background 0.4s ease, color 0.4s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .card {
+        padding: 20px;
+    }
+
+    .card-conteudo h3 {
+        font-size: 1.3rem;
+    }
+}
+/* ======== PÁGINA SOBRE ======== */
+.sobre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    text-align: center;
+}
+
+.sobre-container {
+    max-width: 700px;
+    background: #ffffff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+.sobre-container h2 {
+    color: #002b5b;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.sobre-container p {
+    color: #444;
+    margin-bottom: 16px;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.sobre-container .assinatura {
+    margin-top: 25px;
+    font-style: italic;
+    color: #777;
+}
+
+/* ======== DARK MODE PARA SOBRE ======== */
+body.dark-mode .sobre-container {
+    background: #1a1a1a;
+    color: #eaeaea;
+    box-shadow: 0 4px 12px rgba(255, 0, 0, 0.1);
+}
+
+body.dark-mode .sobre-container h2 {
+    color: #e50914;
+}
+
+body.dark-mode .sobre-container p {
+    color: #ddd;
+}
+
+body.dark-mode .sobre-container .assinatura {
+    color: #e50914;
+}
